@@ -12,7 +12,9 @@ To ensure our projects are created with the latest configurations and README inf
 
 2. Pull down your new repo into your local development environment.
 
-3. Replace `{{My-Project}}` and `{{My Project}}` placeholders throughout the template files.
+3. Rename my-project.php to use your project's slug.
+
+4. Replace `{{My-Project}}` and `{{My Project}}` placeholders throughout the template files.
 
     `{{My-Project}}` corresponds to the the **slug of your project on Github**, e.g. `UCF-News-Plugin`.
 
