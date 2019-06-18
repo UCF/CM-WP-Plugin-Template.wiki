@@ -32,7 +32,7 @@ In addition to setting up your new project on Github using these files, remember
     If your Slack channel name doesn't fit within Slack's allotted character limit, you will need to update references to the project-specific channel URL throughout the project's files.
 
     **NOTE:** if a Slack channel is not appropriate for this type of project, remember to remove references to it in the CONTRIBUTING doc, and make sure the README and CONTRIBUTING docs' wording accurately reflects how others are able to contribute to the project.
-- [Set up a project wiki](https://github.com/UCF/CM-Project-Templates/tree/master#creating-a-new-wiki) for hosting documentation.
+- [Set up a project wiki](https://github.com/UCF/CM-Documentation-Templates/tree/master#creating-a-new-wiki) for hosting documentation.
 
 ## Things to know / project assumptions
 
