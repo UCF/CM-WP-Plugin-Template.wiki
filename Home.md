@@ -12,7 +12,7 @@ To ensure our projects are created with the latest configurations and README inf
 
 2. Pull down your new repo into your local development environment.
 
-3. Rename my-project.php to use your project's slug.
+3. Rename `my-project.php` to use your project's slug.
 
 4. Replace `{{My-Project}}` and `{{My Project}}` placeholders throughout the template files.
 
@@ -40,4 +40,4 @@ Projects generated using these template files assume the following:
 
 - The developer is responsible for setting up registration of ALL project css and js; no enqueuing is included in the template files out-of-the-box
 - Minified css and js will be saved to `static/`
-- A separate README.md file is generated from the README.txt using the `gulp readme` command.  README.md should not be edited directly.
+- A separate `README.md` file is generated from the `README.txt` using the `gulp readme` command.  `README.md` should not be edited directly.
