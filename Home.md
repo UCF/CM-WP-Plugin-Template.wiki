@@ -27,11 +27,6 @@ That's it!  From here, continue developing your plugin as you would normally.  *
 ### Post-setup checklist:
 In addition to setting up your new project on Github using these files, remember to also do the following for all new projects.  Some parts of our project documentation depend on the following existing:
 
-- Set up a new channel on the ucf-wp Slack workspace for your project, using the naming convention `#prj-MY-PROJECT`, where `MY-PROJECT` corresponds to the **slug of your project on Github**, e.g. `#prj-UCF-News-Plugin`.
-
-    If your Slack channel name doesn't fit within Slack's allotted character limit, you will need to update references to the project-specific channel URL throughout the project's files.
-
-    **NOTE:** if a Slack channel is not appropriate for this type of project, remember to remove references to it in the CONTRIBUTING doc, and make sure the README and CONTRIBUTING docs' wording accurately reflects how others are able to contribute to the project.
 - [Set up a project wiki](https://github.com/UCF/CM-Documentation-Templates/tree/master#creating-a-new-wiki) for hosting documentation.
 
 ## Things to know / project assumptions
